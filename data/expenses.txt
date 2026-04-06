@@ -1,0 +1,5 @@
+Icecream, 80.0, Food
+Dress, 567.0, Cloths
+Saridon, 10.0, Medicines
+Pencil, 5.0, Stationery
+Earpods, 1800.0, Accesories
